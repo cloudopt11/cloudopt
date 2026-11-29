@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudopt",
+  "version": "${version}",
+  "name": "CloudOpt",
+  "description": "PvP and DonutSMP optimizer: one-click performance profiles, combat-aware visuals, frametime HUD. Join us: discord.gg/CloudOpt",
+  "authors": ["CloudOpt"],
+  "contact": {
+    "homepage": "https://discord.gg/CloudOpt",
+    "issues": "https://discord.gg/CloudOpt"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cloudopt.CloudOptClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "lithium": "*",
+    "entityculling": "*"
+  }
+}
