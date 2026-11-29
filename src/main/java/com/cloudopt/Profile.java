@@ -2,7 +2,7 @@ package com.cloudopt;
 
 import net.minecraft.client.option.CloudRenderMode;
 import net.minecraft.client.option.GraphicsMode;
-import net.minecraft.client.option.ParticlesMode;
+import net.minecraft.particle.ParticlesMode;
 
 public enum Profile {
     //            label        graphics            clouds               particles               entDist view sim  bob    fov  tilt shadows ao     maxFps vsync
